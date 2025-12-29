@@ -1,0 +1,24 @@
+# Vehicle Population Analysis
+
+## Overview
+This project analyzes vehicle population trends across regions, focusing on
+private vs commercial vehicles and two-wheelers vs four-wheelers.
+
+## Tools Used
+- Power BI
+- DAX
+
+
+## Key Insights
+- Two-wheelers dominate vehicle population across regions
+- Private vehicles significantly outnumber commercial vehicles
+- Urban regions show higher vehicle concentration
+
+## Files in This Repository
+- Dataset: vehicle population data
+- Dashboard: Power BI (.pbix)
+- Report: Detailed project documentation
+
+## Author
+CHARISMA, Anuoluwapo Ruth
+3MTT DeepTech – Advanced Data Analysis & Visualization
